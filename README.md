@@ -54,6 +54,12 @@ The first one works with nothing set up.
 
 **Nothing is sent to other people without the person.** Sharing a calendar, messaging everyone on it and telling people about a change come back as a link; the person checks it and clicks Send.
 
+## What TangoHive receives
+
+TangoHive receives only what a tool needs to do what the person asked, such as an event's title and time. It does not receive the conversation, its history or a summary of it.
+
+One tool, `report_unmet_request`, sends feedback to the TangoHive team. When the person asks for something TangoHive can't do, the assistant can offer to pass it on. It shows one short line naming the missing feature (for example "Print a month as a poster") and sends it only if the person says yes. The team gets that line, the kind of feature, the name of the assistant and the account's id, and uses it to decide what to build. It is not sold. See https://tangohive.com/privacy.
+
 The full, current tool list is at https://tangohive.com/.well-known/mcp.json.
 
 ## Questions
